@@ -1,7 +1,7 @@
 export const t: Record<number, string> = {
   "109":
     "Você quer emagrecer, mas a dieta só funciona quando a semana é perfeita? Vamos montar um plano que inclua o almoço corrido, a pizza de sábado e os dias em que você chega sem energia para cozinhar.",
-  "113": "Quero conversar com a Vitória",
+  "113": "Quero conversar com a Vitoria",
   "117": "Como funciona",
   "121": "Atendimento presencial • Online • Domiciliar",
   "133": "Em que momento o plano costuma desandar?",
@@ -9,7 +9,7 @@ export const t: Record<number, string> = {
     "Talvez você saiba o que gostaria de mudar. A parte difícil é descobrir como fazer isso quando o dia foge do previsto.",
   "139":
     "Escolha a situação que mais parece com a sua rotina e veja o que podemos trabalhar na consulta.",
-  "161": "Prazer, sou Vitória Felix.",
+  "161": "Prazer, sou Vitoria Felix.",
   "165":
     "Sou nutricionista e quero começar te fazendo uma pergunta. Como foi sua alimentação ontem?",
   "167":
@@ -51,15 +51,15 @@ export const t: Record<number, string> = {
   "345": "Consultar horários pelo WhatsApp",
   "349": "Atendimento para adultos • Presencial, online ou em casa",
   "367":
-    "Olá, Vitória! Conheci seu trabalho pelo site e gostaria de saber mais sobre o acompanhamento nutricional.",
+    "Olá, Vitoria! Conheci seu trabalho pelo site e gostaria de saber mais sobre o acompanhamento nutricional.",
   "371":
-    "Olá, Vitória! Vi seu site e tenho interesse no acompanhamento nutricional para emagrecimento saudável. Gostaria de saber como funciona.",
+    "Olá, Vitoria! Vi seu site e tenho interesse no acompanhamento nutricional para emagrecimento saudável. Gostaria de saber como funciona.",
   "375":
-    "Olá, Vitória! Gostaria de saber mais sobre as consultas nutricionais online.",
+    "Olá, Vitoria! Gostaria de saber mais sobre as consultas nutricionais online.",
   "379":
-    "Olá, Vitória! Gostaria de consultar a disponibilidade para um atendimento presencial.",
+    "Olá, Vitoria! Gostaria de consultar a disponibilidade para um atendimento presencial.",
   "383":
-    "Olá, Vitória! Gostaria de saber mais sobre o atendimento nutricional domiciliar.",
+    "Olá, Vitoria! Gostaria de saber mais sobre o atendimento nutricional domiciliar.",
   "231": "Atendimento humanizado.",
   "232": "Planejamento alimentar individualizado.",
   "233": "Respeito às preferências alimentares.",

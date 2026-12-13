@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Vitória Felix",
+  name: "Vitoria Felix",
   crn: "",
   whatsapp: "5511954801860",
   instagramUrl: "",

@@ -259,7 +259,7 @@ function Goals() {
             label="Conversar sobre esse objetivo"
             msg={
               index
-                ? "Olá, Vitória! Gostaria de saber mais sobre " +
+                ? "Olá, Vitoria! Gostaria de saber mais sobre " +
                   names[index].toLowerCase() +
                   "."
                 : t[371]
@@ -300,7 +300,7 @@ function App() {
           </nav>
           <CTA
             label="Agendar consulta"
-            msg="Olá, Vitória! Gostaria de agendar uma consulta."
+            msg="Olá, Vitoria! Gostaria de agendar uma consulta."
           />
           <button
             className="toggle"
@@ -323,7 +323,7 @@ function App() {
             <div className="intro">
               <a className="by" href="#sobre">
                 <img src={p.aboutPhoto} alt="" />
-                Com Vitória Felix • Nutricionista
+                Com Vitoria Felix • Nutricionista
               </a>
               <h1>
                 Nutrição
@@ -345,7 +345,7 @@ function App() {
           </div>
           <div className="wrap edge">
             <a href="#sobre">
-              <ArrowDown size={17} /> Conheça a Vitória
+              <ArrowDown size={17} /> Conheça a Vitoria
             </a>
             <span>Presencial　 /　 Online　 /　 Domiciliar</span>
           </div>
@@ -358,14 +358,14 @@ function App() {
               <blockquote>
                 “{t[175]}”<br />
                 <br />
-                Vitória Felix
+                Vitoria Felix
               </blockquote>
             )}
           </div>
           <div>
             <small>Sobre mim</small>
             <h2>
-              Prazer, sou a <em>Vitória.</em>
+              Prazer, sou a <em>Vitoria.</em>
             </h2>
             {[165, 167, 169, 171].map((i) => (
               <p key={i}>{t[i]}</p>
@@ -400,7 +400,7 @@ function App() {
             <blockquote>{t[241]}</blockquote>
             <CTA
               label={t[245]}
-              msg="Olá, Vitória! Como posso iniciar o acompanhamento?"
+              msg="Olá, Vitoria! Como posso iniciar o acompanhamento?"
             />
           </div>
           <img
@@ -483,7 +483,7 @@ function App() {
           <p>{t[341]}</p>
           <CTA
             label={t[345]}
-            msg="Olá, Vitória! Quais horários estão disponíveis para minha primeira consulta?"
+            msg="Olá, Vitoria! Quais horários estão disponíveis para minha primeira consulta?"
           />
           <p>{t[349]}</p>
         </Block>
@@ -503,7 +503,7 @@ function App() {
         )}
         {p.instagramUrl && <a href={p.instagramUrl}>Instagram</a>}
         <button onClick={() => show("privacy")}>Política de Privacidade</button>
-        © {new Date().getFullYear()} Vitória Felix. Todos os direitos
+        © {new Date().getFullYear()} Vitoria Felix. Todos os direitos
         reservados.
       </footer>
       <CTA label="Vamos conversar?" kind="float" />
